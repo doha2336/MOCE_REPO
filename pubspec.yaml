@@ -1,0 +1,33 @@
+name: testapp
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+#=========================================================
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.0.0 # ممكن نخليها 2.24.0 لو فيه مشكله 
+  firebase_auth: ^5.0.0 # ممكن نخليها 4.17.3 لو فيه مشكله 
+  cloud_firestore: ^5.0.0 # ممكن نخليها 4.13.4 لو فيه مشكله 
+  provider: ^6.1.1
+  intl: ^0.18.1
+  cupertino_icons: ^1.0.8
+
+#=========================================================
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0 # ممكن نخليها 3.0.0 لو فيه مشكله 
+
+
+#=========================================================
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "40661773796",
+    "project_id": "realestatemanager-4d988",
+    "storage_bucket": "realestatemanager-4d988.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40661773796:android:1ab386a36d341b4ec9abf1",
+        "android_client_info": {
+          "package_name": "com.example.realestatemanger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD428Y7B1vRzQeNw3A9cBQ-q_izu-vw4-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
